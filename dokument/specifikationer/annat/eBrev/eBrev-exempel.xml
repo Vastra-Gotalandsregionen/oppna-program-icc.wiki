@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<RootNode xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DokumentTyp="VGR10051">
+  <ListaMedIntyg>
+    <Intyg>
+      <Intygsnummer>111111</Intygsnummer>
+      <GiltigTillOchMed>Tillsvidare</GiltigTillOchMed>
+      <PatientKategoriId />
+      <PersonNummer>191212121212</PersonNummer>
+      <Namn>Tolvan Tolvansson</Namn>
+      <Beviljat>1995-06-22</Beviljat>
+      <Utfärdare>Doktor Jansson</Utfärdare>
+      <UtfärdarId>5652</UtfärdarId>
+      <SkickasTillNamn>Tolvan Tolvansson</SkickasTillNamn>
+      <SkickasTillAdress>Patientgatan 12</SkickasTillAdress>
+      <SkickasTillPostnummer>12345</SkickasTillPostnummer>
+      <SkickasTillPostOrt>Framtiden</SkickasTillPostOrt>
+    </Intyg>
+    <Intyg>
+      <Intygsnummer>222222</Intygsnummer>
+      <GiltigTillOchMed>Tillsvidare</GiltigTillOchMed>
+      <PatientKategoriId />
+      <PersonNummer>191111111111</PersonNummer>
+      <Namn>Elvan Elvansson</Namn>
+      <Beviljat>2015-09-18</Beviljat>
+      <Utfärdare>Doktor Svensson</Utfärdare>
+      <UtfärdarId>3789</UtfärdarId>
+      <SkickasTillNamn>Elvan Elvansson</SkickasTillNamn>
+      <SkickasTillAdress>Sjukstugan 11</SkickasTillAdress>
+      <SkickasTillPostnummer>11111</SkickasTillPostnummer>
+      <SkickasTillPostOrt>Skara</SkickasTillPostOrt>
+    </Intyg>
+  </ListaMedIntyg>
+</RootNode>
