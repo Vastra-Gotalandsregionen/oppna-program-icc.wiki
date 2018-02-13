@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tns:CreateLetter
+    xmlns:tns="urn:riv:infrastructure:itintegration:letter:CreateLetterResponder:1"
+    xmlns:tns1="urn:riv:infrastructure:itintegration:letter:1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="urn:riv:infrastructure:itintegration:letter:CreateLetterResponder:1 CreateLetterResponder_1.0.xsd ">
+    <tns:idempotentId>4c0e3e57-0797-40f9-ea55-ac890825d850</tns:idempotentId>
+    <tns:issueDate>2018-01-19</tns:issueDate>
+    <tns:issueTime>12:00:00</tns:issueTime>
+    <tns:letter>
+        <tns:envelope>
+            <tns1:idempotentId>4c0e3e57-0797-40f9-ea55-ac890825d851</tns1:idempotentId>
+            <tns1:issueDate>2018-01-19</tns1:issueDate>
+            <tns1:issueTime>12:00:00</tns1:issueTime>
+            <tns1:letterTemplateId>VGR10056</tns1:letterTemplateId>
+            <!--  
+            <tns1:letterLanguageCode>tns1:letterLanguageCode</tns1:letterLanguageCode>
+            -->
+            <tns1:recipient>
+                <tns1:name>Tolvan Tolvansson</tns1:name>
+                <tns1:address>
+                    <tns1:postalAddress>
+                        <tns1:addressLine>Ledighetsgatan 8</tns1:addressLine>
+                    </tns1:postalAddress>
+                    <tns1:postalCode>12345</tns1:postalCode>
+                    <tns1:city>Semesterstaden</tns1:city>
+                </tns1:address>
+            </tns1:recipient>
+            <tns1:sender>
+                <tns1:organization>
+                    <tns1:id>
+                        <tns1:id>SE2321000131-E000000000108</tns1:id>
+                        <tns1:codeSystem>1.2.752.129.2.1.4.1</tns1:codeSystem>
+                    </tns1:id>
+                    <tns1:name>Södra Älvsborgs Sjukhus</tns1:name>
+                    <tns1:shortName>SÄS</tns1:shortName>
+                    <tns1:postalCode>50182</tns1:postalCode>
+                    <tns1:city>Borås</tns1:city>
+                </tns1:organization>
+                <tns1:organizationalUnit>
+                    <tns1:id>
+                        <tns1:id>SE2321000131-F000000001268</tns1:id>
+                        <tns1:codeSystem>1.2.752.129.2.1.4.1</tns1:codeSystem>
+                    </tns1:id>
+                    <tns1:name>Laboratorium för klinisk patologi och cytologi</tns1:name>
+                    <tns1:shortName>PATCYT</tns1:shortName>
+                </tns1:organizationalUnit>
+            </tns1:sender>
+            <!--  
+            <tns1:attachments>
+                <tns1:attachment>
+                    <tns1:id>123</tns1:id>
+                </tns1:attachment>
+            </tns1:attachments>
+            -->
+        </tns:envelope>
+        <tns:body>
+            <tns1:group name="patient">
+                <tns1:property name="patientId">
+                    <tns1:identity>
+                        <tns1:id>191212121212</tns1:id>
+                    </tns1:identity>
+                </tns1:property>
+                <tns1:group name="name">
+                    <tns1:property name="fullname">
+                        <tns1:text>Tolvan Tolvansson</tns1:text>
+                    </tns1:property>
+                </tns1:group>
+            </tns1:group>
+        </tns:body>
+    </tns:letter>
+</tns:CreateLetter>

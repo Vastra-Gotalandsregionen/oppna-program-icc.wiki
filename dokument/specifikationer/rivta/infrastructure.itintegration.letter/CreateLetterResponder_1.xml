@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tns:CreateLetter
+    xmlns:tns="urn:riv:infrastructure:itintegration:letter:CreateLetterResponder:1"
+    xmlns:tns1="urn:riv:infrastructure:itintegration:letter:1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="urn:riv:infrastructure:itintegration:letter:CreateLetterResponder:1 CreateLetterResponder_1.0.xsd ">
+    <tns:letter>
+        <tns:envelope>
+            <tns1:letterTemplateId>VGR10056</tns1:letterTemplateId>
+            <tns1:recipient>
+                <tns1:name>Tolvan Tolvansson</tns1:name>
+                <tns1:address>
+                    <tns1:postalAddress>
+                        <tns1:addressLine>Ledighetsgatan 8</tns1:addressLine>
+                    </tns1:postalAddress>
+                    <tns1:postalCode>12345</tns1:postalCode>
+                    <tns1:city>Semesterstaden</tns1:city>
+                </tns1:address>
+            </tns1:recipient>
+        </tns:envelope>
+        <tns:body> 
+            <tns1:group name="patient">
+                <tns1:property name="patientId">
+                    <tns1:identity>
+                        <tns1:id>191212121212</tns1:id>
+                    </tns1:identity>
+                </tns1:property>
+                <tns1:group name="name">
+                    <tns1:property name="fullname">
+                        <tns1:text>Tolvan Tolvansson</tns1:text>
+                    </tns1:property>
+                </tns1:group>
+            </tns1:group>
+        </tns:body>
+    </tns:letter>
+    <tns:letter>
+        <tns:envelope>
+            <tns1:letterTemplateId>XYZ</tns1:letterTemplateId>
+            <tns1:recipient>
+                <tns1:name>Tolvan Tolvansson</tns1:name>
+                <tns1:address>
+                    <tns1:postalAddress>
+                        <tns1:addressLine>c/o Elvan Elvansson</tns1:addressLine>
+                        <tns1:addressLine>Ledighetsgatan 8</tns1:addressLine>
+                    </tns1:postalAddress>
+                    <tns1:postalCode>12345</tns1:postalCode>
+                    <tns1:city>Semesterstaden</tns1:city>
+                </tns1:address>
+            </tns1:recipient>
+        </tns:envelope>
+        <tns:body> 
+            <tns1:group name="patient">
+                <tns1:property name="patientId">
+                    <tns1:identity>
+                        <tns1:id>191212121212</tns1:id>
+                    </tns1:identity>
+                </tns1:property>
+                <tns1:group name="name">
+                    <tns1:property name="fullname">
+                        <tns1:text>Tolvan Tolvansson</tns1:text>
+                    </tns1:property>
+                </tns1:group>
+            </tns1:group>
+        </tns:body>
+    </tns:letter>
+</tns:CreateLetter>
